@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/assets/Vector.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yash Engineer</title>
+    <link rel="icon" href="assets/Vector.svg" type="image/svg+xml">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="container">
+        <nav class="navbar">
+          <div class="nav__logo">
+            <img src="assets/Vector.svg" alt="logo">
+
+          </div>
+          <ul class="nav__links" id="navLinks">
+            <li class="link">
+              <a href="construction/index.html" rel="noopener noreferrer">
+                Construction
+              </a>
+            </li>
+            <li class="link">
+              <a href="shipping/index.html" rel="noopener noreferrer">
+                Shipping
+              </a>
+            </li>
+            <li class="link">
+              <a
+                href="https://asmanexpress.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                AsmanExpress
+              </a>
+            </li>
+          </ul>
+          <div class="nav__toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+
+        <div class="destination__container">
+          <img class="bg__img__1" src="assets/bg-dots.png" alt="bg" />
+          <div class="content">
+            <h1>
+              YASH<br />ENGINEER<br /><span>GROUP</span>
+            </h1>
+            <p>
+              “Ýaş Inžiner” is a visionary company integrating advanced
+              technology and sustainable innovation to develop future-ready
+              infrastructure across construction, architecture, logistics, and
+              e-commerce, setting new standards of quality and reliability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const navToggle = document.getElementById("navToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      navToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
